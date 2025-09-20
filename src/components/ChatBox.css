@@ -1,0 +1,148 @@
+Reset
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html, #root {
+  height: 100%;
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background-color: #18191a;
+  color: white;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 300px;
+  background-color: #242526;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #3a3b3c;
+}
+
+.sidebar h2 {
+  padding: 15px;
+  font-size: 18px;
+  border-bottom: 1px solid #3a3b3c;
+}
+
+.chat-list {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.chat-item {
+  padding: 15px;
+  cursor: pointer;
+  border-bottom: 1px solid #3a3b3c;
+}
+
+.chat-item:hover {
+  background-color: #3a3b3c;
+}
+
+.chat-item.active {
+  background-color: #3a3b3c;
+}
+
+/* Chat Area */
+.chat-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-header {
+  padding: 15px;
+  border-bottom: 1px solid #3a3b3c;
+  font-weight: bold;
+}
+
+.chat-box {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.message {
+  max-width: 60%;
+  padding: 10px 15px;
+  border-radius: 20px;
+  margin: 5px 0;
+  word-wrap: break-word;
+}
+
+.message.other {
+  align-self: flex-start;
+  background-color: #3a3b3c;
+}
+
+.message.me {
+  align-self: flex-end;
+  background-color: #0084ff;
+  color: white;
+}
+
+/* Input */
+.chat-input {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #3a3b3c;
+  background-color: #242526;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  background-color: #3a3b3c;
+  color: white;
+}
+
+.chat-input button {
+  margin-left: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: #0084ff;
+  color: white;
+  cursor: pointer;
+}
+
+.chat-input {
+  display: flex;
+  padding: 10px;
+  background: #333;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  outline: none;
+}
+
+.chat-input .send-btn {
+  background: transparent;
+  border: none;
+  color: #1e90ff;
+  margin-left: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+
